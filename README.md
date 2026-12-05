@@ -3,6 +3,12 @@
 현장 신입을 직접 데리고 다니며 가르치는 로봇 사수
 Hiwonder MechDog · Raspberry Pi 5 · 13팀
 
+## 웹에서 보기
+
+**https://dididip.github.io/safy-field-robotdog-ppt/**
+
+← → 키로 넘기기 · F 발표 모드(전체 화면) · G 전체 슬라이드 · 영상은 슬라이드 안에서 바로 재생
+
 ## 다운로드
 
 **[현장신입로봇독_발표.pptx 받기](https://github.com/DIDIDIP/safy-field-robotdog-ppt/raw/main/%ED%98%84%EC%9E%A5%EC%8B%A0%EC%9E%85%EB%A1%9C%EB%B4%87%EB%8F%85_%EB%B0%9C%ED%91%9C.pptx)** (약 46MB, 실습 영상 4개 포함)
