@@ -112,6 +112,7 @@
 </div>
 
 <script>
+const VER = "20261207b";
 const TOTAL = 19, W = 960, H = 540;
 const TITLES = ["현장 신입 교육 로봇독", "목차", "01 컨셉", "현장 신입을 직접 데리고 다니며 가르치는 로봇 사수", "교육 흐름: 선을 따라 4개 구역을 돌며 배움", "컨셉 영상 · 신입이 로봇독을 따라 실습", "02 실습", "실습 ① 카메라 연결 방식 변경", "실습 ① 로봇독 업그레이드 · 라즈베리파이 5", "실습 ② 선 따라 이동", "실습 ③ 공장 안전장비 착용 교육", "실습 ④ 위험지대 바리게이트 인지", "실습 ⑤ 불량품 · 정품 구별", "시뮬레이션 기능을 실제 MechDog로", "03 실패사례", "실패 · 퀴즈 3개를 한 번에 진행하기", "04 최종 시연", "최종 시연 · 선 따라 이동부터 품질 검사까지", "Q&A"];
 // positions in PowerPoint points (960 x 540)
@@ -126,7 +127,7 @@ for (let i = 1; i <= TOTAL; i++) {
   const el = document.createElement("section");
   el.className = "slide";
   el.setAttribute("aria-label", `${i}. ${TITLES[i - 1]}`);
-  el.innerHTML = `<img alt="${TITLES[i - 1]}" data-src="slides/${pad(i)}.jpg">`;
+  el.innerHTML = `<img alt="${TITLES[i - 1]}" data-src="slides/${pad(i)}.jpg?v=${VER}">`;
   (VIDEOS[i] || []).forEach((v) => el.insertAdjacentHTML("beforeend", `<video style="${pct(v)}" controls playsinline preload="none" poster="video/s${pad(i)}${v[4]}_poster.jpg" src="video/s${pad(i)}${v[4]}.mp4"></video>`));
   (LINKS[i] || []).forEach((l) => el.insertAdjacentHTML("beforeend", `<a class="hot" style="${pct(l)}" href="${l[4]}" target="_blank" rel="noopener" aria-label="링크 열기"></a>`));
   stage.appendChild(el);
@@ -159,7 +160,7 @@ document.getElementById("bar").onclick = (e) => { const r = e.currentTarget.getB
 const grid = document.getElementById("grid"), thumbs = document.getElementById("thumbs");
 for (let i = 1; i <= TOTAL; i++) {
   const b = document.createElement("button");
-  b.innerHTML = `<img loading="lazy" alt="" src="slides/${pad(i)}.jpg"><b>${i}</b>`;
+  b.innerHTML = `<img loading="lazy" alt="" src="slides/${pad(i)}.jpg?v=${VER}"><b>${i}</b>`;
   b.title = TITLES[i - 1];
   b.onclick = () => { go(i); grid.classList.remove("on"); };
   thumbs.appendChild(b);
